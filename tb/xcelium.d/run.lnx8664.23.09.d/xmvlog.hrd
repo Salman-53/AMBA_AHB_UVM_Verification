@@ -1,0 +1,16 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+-INCDIR
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/wishbone_sv
+-INCDIR
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/spi_sv
+-INCDIR
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/tb
+-I_INCDIR
+/home/cc/mnt/XCELIUM2309/tools/methodology/UVM/CDNS-1.1d/sv/src
+-DEFINE
+USE_PARAMETERIZED_WRAPPER
+-I_INCDIR
+/home/cc/mnt/XCELIUM2309/tools/methodology/UVM/CDNS-1.1d/additions/sv

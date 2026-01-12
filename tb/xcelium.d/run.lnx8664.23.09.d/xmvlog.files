@@ -1,0 +1,12 @@
+//
+// File created by:  xrun
+// Do not modify this file
+//
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/spi_sv/spi_pkg.sv
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/spi_sv/spi_if.sv
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/wishbone_sv/wb_pkg.sv
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/wishbone_sv/wb_if.sv
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/dut/fifo4.v
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/dut/simple_spi_top.v
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/tb/hw_top.sv
+/home/cc/salman_ali/UVM_LABS/SPI_Verification/verification/tb/top.sv
